@@ -6,35 +6,41 @@
 <title>농기계 시장 동향 대시보드</title>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif; background:#0d1426; color:#eef2f8; padding:24px 16px 48px; }
+  body { font-family:'Inter','Malgun Gothic','Apple SD Gothic Neo',-apple-system,sans-serif; background:#ffffff; color:#171717; padding:0 16px 56px; }
   .wrap { max-width:960px; margin:0 auto; }
-  header { border-top:6px solid #ffc400; padding-top:18px; margin-bottom:8px; }
-  h1 { font-size:30px; }
-  .date { color:#9fb0cc; margin-top:6px; font-size:15px; }
-  .verdict { background:#152037; border-left:5px solid #ffc400; padding:16px 18px; margin:20px 0; font-size:17px; line-height:1.55; }
-  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:20px 0; }
-  .kpi { background:#152037; border-radius:10px; padding:18px; }
-  .kpi .label { color:#9fb0cc; font-size:14px; }
-  .kpi .value { font-size:28px; font-weight:bold; margin:8px 0 4px; }
+  header { background:linear-gradient(180deg,#cfe7ff 0%,#eaf4ff 45%,#ffffff 100%); margin:0 -16px; padding:40px 16px 28px; }
+  header .inner { max-width:960px; margin:0 auto; }
+  h1 { font-size:34px; font-weight:600; letter-spacing:-0.5px; color:#171717; }
+  .date { color:#60646c; margin-top:8px; font-size:15px; }
+  .verdict { background:#171717; color:#ffffff; border-radius:12px; padding:18px 20px; margin:24px 0 8px; font-size:16.5px; line-height:1.6; }
+  .verdict b { color:#ffffff; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:16px 0; }
+  .kpi { background:#ffffff; border:1px solid #dcdee0; border-radius:12px; padding:18px; }
+  .kpi .label { color:#60646c; font-size:14px; }
+  .kpi .value { font-size:28px; font-weight:600; letter-spacing:-0.5px; margin:8px 0 4px; color:#171717; }
   .kpi .delta { font-size:14px; }
-  .down { color:#ff7a7a; } .up { color:#6fe08a; } .flat { color:#ffd34d; }
-  section { background:#111c33; border-radius:10px; padding:20px; margin:16px 0; }
-  h2 { font-size:21px; color:#ffc400; margin-bottom:12px; }
+  .down { color:#d92d20; } .up { color:#16a34a; } .flat { color:#ab6400; }
+  section { background:#fafafa; border:1px solid #f0f0f3; border-radius:12px; padding:20px; margin:16px 0; }
+  h2 { font-size:20px; font-weight:600; letter-spacing:-0.3px; color:#171717; margin-bottom:12px; }
   table { width:100%; border-collapse:collapse; font-size:15px; }
-  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid #26355a; }
-  th { color:#9fb0cc; font-weight:normal; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid #f0f0f3; color:#171717; }
+  th { color:#999999; font-weight:500; }
+  td.note { color:#60646c; }
   ul { list-style:none; }
-  li { padding:7px 0; border-bottom:1px solid #1d2c4e; line-height:1.55; font-size:15.5px; }
+  li { padding:7px 0; border-bottom:1px solid #f0f0f3; line-height:1.6; font-size:15.5px; color:#171717; }
   li:last-child { border-bottom:none; }
-  b { color:#fff; }
-  .src { color:#7e90b5; font-size:13px; margin-top:20px; line-height:1.6; }
+  b { color:#171717; }
+  a { color:#0d74ce; }
+  .src { color:#999999; font-size:13px; margin-top:20px; line-height:1.6; }
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <h1>농기계 시장 동향 대시보드</h1>
-    <div class="date">2026년 12월 1일 기준 · 정적 스냅샷 (GitHub Pages 공유용) · 업데이트: 북미/중남미/캐나다 분리, 유럽 국가별 구분</div>
+    <div class="inner">
+      <h1>농기계 시장 동향 대시보드</h1>
+      <div class="date">2026년 12월 1일 기준 · 정적 스냅샷 (GitHub Pages 공유용) · Expo 디자인 적용 버전</div>
+    </div>
   </header>
 
   <div class="verdict"><b>한 줄 판정</b> — 선진국(북미·유럽)은 하락 사이클 바닥 구간, 인도·중국만 성장. 국내는 대수 정체 속 자율주행·고출력으로 질적 전환 중. 단, 인도 제조사들은 연간 전망을 보합~소폭 감소로 하향한 상태다.</div>
@@ -50,8 +56,8 @@
     <h2>북미 (2026년, 전년 대비)</h2>
     <table>
       <tr><th>국가</th><th>동향</th><th>비고</th></tr>
-      <tr><td>미국</td><td class="down">1~10월 152,306대 (-11.6%)</td><td>연간 판매 2021년 31.8만 → 2025년 19.6만 대로 축소</td></tr>
-      <tr><td>캐나다</td><td class="down">1~9월 14,970대 (-9.6%)</td><td>미국보다 낙폭 작음. 100마력 이상 대형은 오히려 증가(+6.2%)</td></tr>
+      <tr><td>미국</td><td class="down">1~10월 152,306대 (-11.6%)</td><td class="note">연간 판매 2021년 31.8만 → 2025년 19.6만 대로 축소</td></tr>
+      <tr><td>캐나다</td><td class="down">1~9월 14,970대 (-9.6%)</td><td class="note">미국보다 낙폭 작음. 100마력 이상 대형은 오히려 증가(+6.2%)</td></tr>
     </table>
   </section>
 
@@ -59,8 +65,8 @@
     <h2>중남미 (2026년, 전년 대비)</h2>
     <table>
       <tr><th>국가</th><th>동향</th><th>비고</th></tr>
-      <tr><td>브라질</td><td class="down">1~7월 -19%</td><td>고금리·농산물 가격 약세로 구매 위축</td></tr>
-      <tr><td>아르헨티나</td><td class="down">상반기 -27%</td><td>경제 불안으로 투자 보류</td></tr>
+      <tr><td>브라질</td><td class="down">1~7월 -19%</td><td class="note">고금리·농산물 가격 약세로 구매 위축</td></tr>
+      <tr><td>아르헨티나</td><td class="down">상반기 -27%</td><td class="note">경제 불안으로 투자 보류</td></tr>
     </table>
   </section>
 
@@ -68,12 +74,12 @@
     <h2>유럽 — 국가별 (2026년, 전년 대비)</h2>
     <table>
       <tr><th>국가</th><th>동향</th><th>비고</th></tr>
-      <tr><td>독일</td><td class="down">1~9월 -6%</td><td>유럽 최대 시장, 완만한 감소</td></tr>
-      <tr><td>프랑스</td><td class="down">1~9월 -3.3%</td><td>낙폭은 상대적으로 작음</td></tr>
-      <tr><td>스페인</td><td class="down">1~9월 -4.6%</td><td></td></tr>
-      <tr><td>이탈리아</td><td class="down">1~10월 -5.4%</td><td></td></tr>
-      <tr><td>폴란드</td><td class="down">1~9월 -18.8%</td><td>동유럽 낙폭이 가장 큼</td></tr>
-      <tr><td>영국</td><td class="up">+17.4%</td><td>유럽에서 유일하게 반등</td></tr>
+      <tr><td>독일</td><td class="down">1~9월 -6%</td><td class="note">유럽 최대 시장, 완만한 감소</td></tr>
+      <tr><td>프랑스</td><td class="down">1~9월 -3.3%</td><td class="note">낙폭은 상대적으로 작음</td></tr>
+      <tr><td>스페인</td><td class="down">1~9월 -4.6%</td><td class="note"></td></tr>
+      <tr><td>이탈리아</td><td class="down">1~10월 -5.4%</td><td class="note"></td></tr>
+      <tr><td>폴란드</td><td class="down">1~9월 -18.8%</td><td class="note">동유럽 낙폭이 가장 큼</td></tr>
+      <tr><td>영국</td><td class="up">+17.4%</td><td class="note">유럽에서 유일하게 반등</td></tr>
     </table>
   </section>
 
@@ -81,10 +87,10 @@
     <h2>아시아·기타 (2026년, 전년 대비)</h2>
     <table>
       <tr><th>지역</th><th>동향</th><th>비고</th></tr>
-      <tr><td>인도</td><td class="up">9월 누적 약 90만 대 (+15%)</td><td>2026년 100만 대 전망이나 연간 가이던스 하향</td></tr>
-      <tr><td>중국</td><td class="up">상반기 178,000대 (+5.5%)</td><td>정부 기계화 보조금 뒷받침</td></tr>
-      <tr><td>호주</td><td class="down">1~9월 -11%</td><td></td></tr>
-      <tr><td>튀르키예</td><td class="down">1~8월 -46.2%</td><td>전 지역 중 낙폭 최대</td></tr>
+      <tr><td>인도</td><td class="up">9월 누적 약 90만 대 (+15%)</td><td class="note">2026년 100만 대 전망이나 연간 가이던스 하향</td></tr>
+      <tr><td>중국</td><td class="up">상반기 178,000대 (+5.5%)</td><td class="note">정부 기계화 보조금 뒷받침</td></tr>
+      <tr><td>호주</td><td class="down">1~9월 -11%</td><td class="note"></td></tr>
+      <tr><td>튀르키예</td><td class="down">1~8월 -46.2%</td><td class="note">전 지역 중 낙폭 최대</td></tr>
     </table>
   </section>
 
@@ -124,7 +130,7 @@
     </ul>
   </section>
 
-  <p class="src">출처: AEM(미국 장비제조업협회), FederUnacoma, GTM, Grand View Research, 에스코츠 쿠보타 공시(2026-12-01), 뉴스토마토·매일일보·한국농기계신문. 이 페이지는 특정 시점의 스냅샷이며 자동 갱신되지 않습니다.</p>
+  <p class="src">출처: AEM(미국 장비제조업협회), FederUnacoma, GTM, Grand View Research, 에스코츠 쿠보타 공시(2026-12-01), 뉴스토마토·매일일보·한국농기계신문. 디자인: Expo DESIGN.md (awesome-design-md 모음집) 적용. 이 페이지는 특정 시점의 스냅샷이며 자동 갱신되지 않습니다.</p>
 </div>
 </body>
 </html>
