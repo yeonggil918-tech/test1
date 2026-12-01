@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>농기계 시장 동향 대시보드</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif; background:#0d1426; color:#eef2f8; padding:24px 16px 48px; }
+  .wrap { max-width:960px; margin:0 auto; }
+  header { border-top:6px solid #ffc400; padding-top:18px; margin-bottom:8px; }
+  h1 { font-size:30px; }
+  .date { color:#9fb0cc; margin-top:6px; font-size:15px; }
+  .verdict { background:#152037; border-left:5px solid #ffc400; padding:16px 18px; margin:20px 0; font-size:17px; line-height:1.55; }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:20px 0; }
+  .kpi { background:#152037; border-radius:10px; padding:18px; }
+  .kpi .label { color:#9fb0cc; font-size:14px; }
+  .kpi .value { font-size:28px; font-weight:bold; margin:8px 0 4px; }
+  .kpi .delta { font-size:14px; }
+  .down { color:#ff7a7a; } .up { color:#6fe08a; } .flat { color:#ffd34d; }
+  section { background:#111c33; border-radius:10px; padding:20px; margin:16px 0; }
+  h2 { font-size:21px; color:#ffc400; margin-bottom:12px; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { text-align:left; padding:8px 6px; border-bottom:1px solid #26355a; }
+  th { color:#9fb0cc; font-weight:normal; }
+  ul { list-style:none; }
+  li { padding:7px 0; border-bottom:1px solid #1d2c4e; line-height:1.55; font-size:15.5px; }
+  li:last-child { border-bottom:none; }
+  b { color:#fff; }
+  .src { color:#7e90b5; font-size:13px; margin-top:20px; line-height:1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>농기계 시장 동향 대시보드</h1>
+    <div class="date">2026년 12월 1일 기준 · 정적 스냅샷 (GitHub Pages 공유용)</div>
+  </header>
+
+  <div class="verdict"><b>한 줄 판정</b> — 선진국(북미·유럽)은 하락 사이클 바닥 구간, 인도·중국만 성장. 국내는 대수 정체 속 자율주행·고출력으로 질적 전환 중. 단, 인도 제조사들은 연간 전망을 보합~소폭 감소로 하향한 상태다.</div>
+
+  <div class="kpis">
+    <div class="kpi"><div class="label">국내 트랙터 판매 (2026 전망)</div><div class="value">약 10,200대</div><div class="delta flat">5년 연속 감소 멈추는 보합</div></div>
+    <div class="kpi"><div class="label">미국 농업용 트랙터 (1~10월)</div><div class="value">152,306대</div><div class="delta down">전년 대비 -11.6%</div></div>
+    <div class="kpi"><div class="label">인도 트랙터 (9월 누적)</div><div class="value">약 90만 대</div><div class="delta up">전년 대비 +15%</div></div>
+    <div class="kpi"><div class="label">글로벌 트랙터 시장 (2025)</div><div class="value">약 675억 달러</div><div class="delta up">2026년 712억 달러 전망</div></div>
+  </div>
+
+  <section>
+    <h2>지역별 판매 동향 (2026년, 전년 대비)</h2>
+    <table>
+      <tr><th>지역</th><th>동향</th><th>비고</th></tr>
+      <tr><td>미국</td><td class="down">1~9월 -13%</td><td>연간 판매 2021년 31.8만 → 2025년 19.6만 대</td></tr>
+      <tr><td>유럽</td><td class="down">독일 -6% · 프랑스 -3.3% · 폴란드 -18.8%</td><td>영국만 +17.4% 반등</td></tr>
+      <tr><td>인도</td><td class="up">9월 누적 약 90만 대 (+15%)</td><td>2026년 100만 대 전망이나 연간 가이던스 하향</td></tr>
+      <tr><td>중국</td><td class="up">상반기 178,000대 (+5.5%)</td><td>정부 기계화 보조금 뒷받침</td></tr>
+      <tr><td>브라질·아르헨티나</td><td class="down">-19% · -27%</td><td>호주 -11%, 튀르키예 -46.2%</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>오늘의 신규 재료 — 인도 11월 판매 (12/1 공시)</h2>
+    <ul>
+      <li><b>에스코츠 쿠보타 11월</b>: 총 10,580대 (+17.9%), 국내 10,122대 (+15.9%), 수출 458대 (+87.7%)</li>
+      <li>단, 10월은 마힌드라 국내 -13%, 에스코츠 -10.9%로 부진 — 명절(디왈리) 시기 이동에 따른 월별 변동이 크다</li>
+      <li>마힌드라·에스코츠 모두 FY27 연간 전망을 "성장"에서 "보합~소폭 감소"로 하향. 하반기 두 자릿수 감소 경고</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>국내 업체 (2026년 3분기)</h2>
+    <ul>
+      <li><b>TYM</b>: 1~9월 매출 8,123억원 (+14.0%), 영업이익 984억원 (+78.0%). 미국 매출 비중 67.7%, 중대형 믹스·현지 거점 효과. 100억원 자사주 매입 발표</li>
+      <li><b>대동</b>: 1~9월 매출 1조 1,972억원 (+3.6%), 영업이익 79억원 (-83.3%). 북미·유럽 부진. 새만금 AI 로봇팜 프로젝트(약 3,000억원) 기대감</li>
+      <li><b>기술 경쟁</b>: 대동 HX1400 AI(레벨4 자율주행), TYM T130(레벨3), LS엠트론 MT9 자율주행·전기 트랙터</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>글로벌 업체</h2>
+    <ul>
+      <li><b>존디어</b>: FY2025 매출 456.8억 달러 (-12%). "2026년이 대형 농업 사이클의 바닥", 북미 대형 수요 -15~20% 전망</li>
+      <li><b>CNH</b>: 3분기 순이익 -78%, 북미 소형 트랙터 판매 -41%. 딜러 재고 감축이 과제</li>
+      <li><b>AGCO</b>: 2026년 매출 가이던스 104~107억 달러, 물량 보합 전망</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>전망</h2>
+    <ul>
+      <li>북미·유럽 회복 시점은 2027년 중후반 이후 (금리 완화·가격 안정 전제)</li>
+      <li>전 세계 농기계 시장은 2026~2029년 연평균 약 +4.5% 성장 전망</li>
+      <li>침체기에도 자율주행·정밀농업·대체연료 기술 투자는 확대 중</li>
+    </ul>
+  </section>
+
+  <p class="src">출처: AEM(미국 장비제조업협회), FederUnacoma, GTM, Grand View Research, 에스코츠 쿠보타 공시(2026-12-01), 뉴스토마토·매일일보·한국농기계신문. 이 페이지는 특정 시점의 스냅샷이며 자동 갱신되지 않습니다.</p>
+</div>
+</body>
+</html>
